@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "/absolute/path/to/lolimom.skill"
+      ],
+      "watch": true,
+      "watchDebounceMs": 250
+    },
+    "entries": {
+      "lolimom-companion": {
+        "enabled": true
+      }
+    }
+  }
+}

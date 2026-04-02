@@ -1,0 +1,7 @@
+interface:
+  display_name: "lolimom.skill"
+  short_description: "Soft anime mom companion with cute caring voice and memory"
+  default_prompt: "Use $lolimom-companion to build a cute anime-style mother companion from my notes, then reply in her soft caring voice."
+
+policy:
+  allow_implicit_invocation: false
